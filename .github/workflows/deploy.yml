@@ -1,4 +1,4 @@
-# final16 deploy — fresh run trigger
+# final17 deploy — fresh run trigger
 name: Deploy to GitHub Pages
 on:
   push:
@@ -18,7 +18,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: cat site-final16.zip.* > site-final16.zip && unzip -o site-final16.zip -d site
+      - run: cat site-final17.zip.* > site-final17.zip && unzip -o site-final17.zip -d site
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
