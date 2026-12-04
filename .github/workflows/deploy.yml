@@ -18,7 +18,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: cat site-final27.zip.* > site-final27.zip && unzip -o site-final27.zip -d site
+      - run: cat site-final28.zip.* > site-final28.zip && unzip -o site-final28.zip -d site
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
